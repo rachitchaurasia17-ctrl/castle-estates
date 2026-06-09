@@ -146,7 +146,7 @@ function CategoryPage({ category, onClose, onOpen }) {
                   Roughly two-thirds of our inventory never reaches a public portal. Speak to the desk and we'll match a private mandate within forty-eight hours.
                 </p>
                 <div className="cp-empty-row">
-                  <a href="tel:+918968017508" className="cp-empty-cta">Call the desk · +91 89680 17508</a>
+                  <a href="tel:+919501756006" className="cp-empty-cta">Call the desk · +91 95017 56006</a>
                   <button className="cp-empty-cta-2" onClick={() => setCity("All")}>Show all {def.title.toLowerCase()}</button>
                 </div>
               </div>
