@@ -92,7 +92,7 @@ function BookingModal({ open, onClose }) {
       }
       setSent(true);
     } catch (err) {
-      setError("Could not reach the desk. Please call +91 95017 56006.");
+      setError("Could not reach the desk. Please call +91 95011 61199.");
     } finally {
       setSending(false);
     }
@@ -104,7 +104,7 @@ function BookingModal({ open, onClose }) {
       <div className={"bm-shell " + (open ? "open" : "")} role="dialog" aria-label="Schedule a viewing">
         <header className="bm-head">
           <div>
-            <div className="bm-eyebrow"><span className="bm-rule"/>Chirag Infra · Reservation Desk</div>
+            <div className="bm-eyebrow"><span className="bm-rule"/>Castle Estates · Reservation Desk</div>
             <div className="bm-title">Schedule a Viewing</div>
           </div>
           <div className="bm-head-actions">
@@ -246,7 +246,7 @@ function BookingModal({ open, onClose }) {
               <button type="submit" disabled={!canSubmit} className="bm-cta">
                 {sending ? "Holding your slot…" : "Confirm Reservation →"}
               </button>
-              <a href="tel:+919501756006" className="bm-call">Or call the desk · +91 95017 56006</a>
+              <a href="tel:+919501161199" className="bm-call">Or call the desk · +91 95011 61199</a>
             </aside>
           </form>
         )}

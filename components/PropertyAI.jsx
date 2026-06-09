@@ -7,12 +7,12 @@
 const GROQ_KEY = ""; // Add your Groq API key here
 const GROQ_MODEL = "llama-3.3-70b-versatile";
 
-const SYSTEM_PROMPT = `You are Property AI, the digital concierge for Chirag Infra — a trusted property consultancy in the Mohali tri-city (Mohali, Chandigarh, Zirakpur, Kharar, New Chandigarh).
+const SYSTEM_PROMPT = `You are Property AI, the digital concierge for Castle Estates — a trusted property consultancy in the Mohali tri-city (Mohali, Chandigarh, Zirakpur, Kharar, New Chandigarh).
 
 Firm facts:
-- Firm: Chirag Infra
+- Firm: Castle Estates
 - Office: ALC Market, District One, Sector 68, Mohali, Punjab 160062
-- Phone: +91 95017 56006
+- Phone: +91 95011 61199
 - GMADA empanelled, RERA registered (PB-RERA)
 - Practice: Residential, Commercial, Land/Plots, Investment Advisory, NRI Services, Title & Due Diligence
 - Tagline: Property Experts · Mohali
@@ -89,7 +89,7 @@ function PropertyAI({ onSchedule }) {
       const reply = (data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || "Sorry — I lost that. Could you say it again?";
       setMessages((m) => [...m, { role: "assistant", content: reply.trim() }]);
     } catch (e) {
-      setMessages((m) => [...m, { role: "assistant", content: "I can't reach my brain right now. Please call the desk on +91 95017 56006 — they'll be happy to help." }]);
+      setMessages((m) => [...m, { role: "assistant", content: "I can't reach my brain right now. Please call the desk on +91 95011 61199 — they'll be happy to help." }]);
     } finally {
       setSending(false);
     }

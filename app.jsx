@@ -90,7 +90,7 @@ function Nav({ onContact }) {
             <Crown dark={onDark} />
             <div style={{ lineHeight: 1.05 }}>
               <div className="clash" style={{ fontSize: 20, letterSpacing: "-0.03em", color: navInk, transition: "color 400ms cubic-bezier(0.16, 1, 0.3, 1)" }}>
-                Chirag Infra <span style={{ fontFamily: "Gambarino, Georgia, serif", fontStyle: "italic", fontWeight: 400, letterSpacing: "-0.02em" }}>Real Estate</span>
+                Castle Estates <span style={{ fontFamily: "Gambarino, Georgia, serif", fontStyle: "italic", fontWeight: 400, letterSpacing: "-0.02em" }}>Real Estate</span>
               </div>
               <div className="uc" style={{ fontSize: 10, color: navMute, letterSpacing: "0.16em", transition: "color 400ms cubic-bezier(0.16, 1, 0.3, 1)" }}>Property Experts · Mohali</div>
             </div>
@@ -151,8 +151,8 @@ function Nav({ onContact }) {
             className="uc"
             style={{ fontSize: 13, letterSpacing: "0.12em", padding: "18px 28px", borderRadius: 999, border: "none", background: "var(--ink-2)", color: "var(--bg)", cursor: "pointer", textAlign: "center" }}
           >Schedule a Viewing →</button>
-          <a href="tel:+919501756006" className="uc" style={{ fontSize: 12, letterSpacing: "0.14em", color: "var(--mute)", textAlign: "center" }}>
-            +91 95017 56006
+          <a href="tel:+919501161199" className="uc" style={{ fontSize: 12, letterSpacing: "0.14em", color: "var(--mute)", textAlign: "center" }}>
+            +91 95011 61199
           </a>
         </div>
       </div>
@@ -166,7 +166,7 @@ function Crown({ dark = true }) {
   return (
     <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
       <circle cx="20" cy="20" r="19" stroke={stroke} strokeWidth="1" />
-      <path d="M10 22 L14 14 L20 19 L26 14 L30 22 L28 26 L12 26 Z" fill="#C5A880" />
+      <path d="M10 22 L14 14 L20 19 L26 14 L30 22 L28 26 L12 26 Z" fill="#00A3FF" />
       <text x="20" y="24" textAnchor="middle" fontFamily="Clash Display, sans-serif" fontWeight="700" fontSize="9" fill={stroke} letterSpacing="-0.02em">SR</text>
     </svg>
   );
@@ -251,7 +251,7 @@ function Hero({ active }) {
         <div className="hero-top hero-fade" style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 24, flexWrap: "wrap" }}>
           <div style={{ maxWidth: 340 }}>
             <div className="uc" style={{ fontSize: 10, color: "rgba(255,255,255,0.78)", letterSpacing: "0.22em", marginBottom: 14, display: "inline-flex", alignItems: "center", gap: 10 }}>
-              <span style={{ width: 28, height: 1, background: "#C5A880", display: "inline-block" }} />
+              <span style={{ width: 28, height: 1, background: "#00A3FF", display: "inline-block" }} />
               Property Experts · Mohali
             </div>
             <p style={{ margin: 0, fontSize: 14, color: "rgba(255,255,255,0.86)", lineHeight: 1.55, maxWidth: 300 }}>
@@ -271,11 +271,11 @@ function Hero({ active }) {
             <span className="hero-word w-1">PROPERTY</span>
           </div>
           <div className="clash hero-headline-2" style={{ fontSize: "clamp(60px, 13.5vw, 270px)", letterSpacing: "-0.05em", lineHeight: 0.92, color: "#ffffff", fontWeight: 500, display: "flex", alignItems: "baseline", gap: "0.18em" }}>
-            <span className="hero-word w-2" style={{ fontFamily: "Gambarino, Georgia, serif", fontStyle: "italic", fontWeight: 400, letterSpacing: "-0.04em", fontSize: "0.92em", color: "#C5A880" }}>as</span>
+            <span className="hero-word w-2" style={{ fontFamily: "Gambarino, Georgia, serif", fontStyle: "italic", fontWeight: 400, letterSpacing: "-0.04em", fontSize: "0.92em", color: "#00A3FF" }}>as</span>
             <span className="hero-word w-3">CAPITAL.</span>
           </div>
           <div className="hero-word hero-tagline" style={{ marginTop: 18, display: "inline-flex", alignItems: "center", gap: 14, fontFamily: "Gambarino, Georgia, serif", fontStyle: "italic", fontSize: 18, color: "rgba(244,237,227,0.82)", letterSpacing: "-0.005em" }}>
-            <span style={{ width: 36, height: 1, background: "#C5A880", display: "inline-block" }} />
+            <span style={{ width: 36, height: 1, background: "#00A3FF", display: "inline-block" }} />
             Expert property guidance · Trusted since inception.
           </div>
         </div>
@@ -293,8 +293,8 @@ function Hero({ active }) {
               View The Portfolio
               <span className="arrow">→</span>
             </a>
-            <a href="tel:+919501756006" className="uc" style={{ fontSize: 11, letterSpacing: "0.18em", color: "rgba(255,255,255,0.72)" }}>
-              +91 95017 56006
+            <a href="tel:+919501161199" className="uc" style={{ fontSize: 11, letterSpacing: "0.18em", color: "rgba(255,255,255,0.72)" }}>
+              +91 95011 61199
             </a>
           </div>
         </div>
@@ -434,7 +434,7 @@ function Manifesto() {
           We do not sell <em>square feet</em>. We place <em>capital</em> where the city is going — quietly, between long-standing buyers and sellers, on titles that arrive at the closing table already clean.
         </blockquote>
         <div className="manifesto-credit">
-          <span className="manifesto-sig">— Chirag Infra</span>
+          <span className="manifesto-sig">— Castle Estates</span>
           <span className="manifesto-role">Property Experts · Mohali</span>
         </div>
         <div className="manifesto-grid">
@@ -598,7 +598,7 @@ function Portfolio({ properties, onOpen }) {
           <div style={{ marginTop: 36, display: "flex", justifyContent: "center" }}>
             <button onClick={() => setShowAll(true)} className="uc"
               style={{ fontSize: 12, letterSpacing: "0.18em", padding: "16px 32px", borderRadius: 999, border: "1px solid var(--accent)", background: "transparent", color: "var(--ink)", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 12, transition: "background 400ms cubic-bezier(0.16, 1, 0.3, 1), transform 400ms cubic-bezier(0.16, 1, 0.3, 1)" }}
-              onMouseEnter={(e) => { e.currentTarget.style.background = "rgba(197,168,128,0.08)"; e.currentTarget.style.transform = "translateY(-2px)"; }}
+              onMouseEnter={(e) => { e.currentTarget.style.background = "rgba(0,163,255,0.08)"; e.currentTarget.style.transform = "translateY(-2px)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.transform = "translateY(0)"; }}
             >
               View {hidden} more {hidden === 1 ? "mandate" : "mandates"} <span style={{ fontSize: 14 }}>↓</span>
@@ -898,8 +898,8 @@ function Viewing({ p }) {
             <button type="submit" className="uc" style={{ fontSize: 12, letterSpacing: "0.14em", padding: "16px 28px", borderRadius: 999, background: "var(--ink-2)", color: "var(--bg)", border: "none", cursor: "pointer" }}>
               Request Viewing →
             </button>
-            <a href="tel:+919501756006" className="uc" style={{ fontSize: 12, letterSpacing: "0.14em", color: "var(--mute)" }}>
-              or call +91 95017 56006
+            <a href="tel:+919501161199" className="uc" style={{ fontSize: 12, letterSpacing: "0.14em", color: "var(--mute)" }}>
+              or call +91 95011 61199
             </a>
           </div>
         </form>
@@ -992,7 +992,7 @@ function Principal() {
         <div className="principal-grid">
           <div>
             <div className="principal-frame">
-              <img src="assets/chirag-about.jpg" alt="Chirag Infra office interior" />
+              <img src="assets/castle-about.jpg" alt="Castle Estates office interior" />
             </div>
             <div className="principal-credits">
               <div className="principal-credit">
@@ -1015,7 +1015,7 @@ function Principal() {
           </div>
           <div className="principal-right">
             <div className="manifesto-eyebrow" style={{ marginBottom: 0 }}>Our Expertise · Mohali Tri-City</div>
-            <h2 className="principal-name">Chirag Infra <em>Real Estate</em></h2>
+            <h2 className="principal-name">Castle Estates <em>Real Estate</em></h2>
             <p className="principal-bio">
               Dedicated to placing quality property in the Mohali tri-city. We specialize in residential, commercial and land mandates — known for thorough consultancy and transparent guidance from discovery to closing.
             </p>
@@ -1073,12 +1073,12 @@ function Press() {
 /* ───────────────────── Reviews (replaces Journal) ───────────────────── */
 function Reviews() {
   const all = [
-    { name: "Aman Khurana",    initial: "A", stars: 5, time: "2 months ago", text: "Chirag Infra closed our SCO purchase end-to-end. From paperwork to registry, every detail was handled with extraordinary discretion. The most professional consultancy in the region." },
+    { name: "Aman Khurana",    initial: "A", stars: 5, time: "2 months ago", text: "Castle Estates closed our SCO purchase end-to-end. From paperwork to registry, every detail was handled with extraordinary discretion. The most professional consultancy in the region." },
     { name: "Priya Malhotra",   initial: "P", stars: 5, time: "3 weeks ago", text: "The title memo was a revelation — we understood everything about the property before we signed. Rare to find this level of care in Indian real estate." },
     { name: "Rohit Sandhu",     initial: "R", stars: 5, time: "1 month ago", text: "The team found us a kothi in Sector 91 that wasn't on any portal. Their relationships and market knowledge are clearly exceptional." },
     { name: "Neha Bedi",        initial: "N", stars: 5, time: "5 days ago",  text: "From the UK we trusted them blind for our NRI investment. The quarterly photographic reports and rental management have been faultless." },
     { name: "Karan Gupta",      initial: "K", stars: 5, time: "2 weeks ago", text: "Walked in for one plot, walked out understanding the entire Mohali market. Honest, patient, no hard sell — only counsel." },
-    { name: "Sunita Puri",      initial: "S", stars: 5, time: "1 month ago", text: "Three transactions with Chirag Infra now. Their word is genuinely their bond. Wouldn't dream of going elsewhere." },
+    { name: "Sunita Puri",      initial: "S", stars: 5, time: "1 month ago", text: "Three transactions with Castle Estates now. Their word is genuinely their bond. Wouldn't dream of going elsewhere." },
     { name: "Vikram Ahuja",     initial: "V", stars: 5, time: "6 weeks ago", text: "The investment memo for our Sector 67 SCO was the kind of due diligence I'd expect from a top-tier law firm. Beautifully laid out." },
     { name: "Ananya Rana",      initial: "A", stars: 5, time: "3 months ago", text: "The quietest, classiest property desk in the tri-city. They place capital, they don't sell square feet." },
     { name: "Manjit Bhullar",   initial: "M", stars: 5, time: "4 months ago", text: "GMADA plot paperwork can be a nightmare. The desk handled mutation, dues and conveyance without me having to step into an office once." },
@@ -1132,7 +1132,7 @@ function ReviewCard({ r }) {
         </div>
         <div className="rv-stars" aria-label={r.stars + " stars"}>
           {Array.from({ length: r.stars }).map((_, i) => (
-            <svg key={i} width="13" height="13" viewBox="0 0 24 24" fill="#C5A880"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></svg>
+            <svg key={i} width="13" height="13" viewBox="0 0 24 24" fill="#00A3FF"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></svg>
           ))}
         </div>
       </div>
@@ -1182,12 +1182,12 @@ function About() {
       <div className="container" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 56, alignItems: "flex-start" }}>
         <div className="about-photo-col" style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 360, width: "100%", justifySelf: "start" }}>
           <div className="gs-wrap" style={{ aspectRatio: "4/5", borderRadius: 999, overflow: "hidden", position: "relative", background: "#1a1714", width: "100%" }}>
-            <div className="gs" style={{ position: "absolute", inset: 0, backgroundImage: "url(assets/chirag-about.jpg)", backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat" }} />
+            <div className="gs" style={{ position: "absolute", inset: 0, backgroundImage: "url(assets/castle-about.jpg)", backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat" }} />
           </div>
 
           <div style={{ border: "1px solid var(--line)", borderRadius: 8, padding: "20px 22px", background: "var(--paper)", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 14 }}>
             <div>
-              <div className="clash" style={{ fontSize: 19, letterSpacing: "-0.02em", fontWeight: 600, lineHeight: 1.1 }}>Chirag Infra</div>
+              <div className="clash" style={{ fontSize: 19, letterSpacing: "-0.02em", fontWeight: 600, lineHeight: 1.1 }}>Castle Estates</div>
               <div className="uc" style={{ fontSize: 10, color: "var(--mute)", letterSpacing: "0.16em", marginTop: 6 }}>Property Experts · Mohali</div>
             </div>
             <svg width="74" height="40" viewBox="0 0 120 60" fill="none" aria-hidden="true">
@@ -1197,13 +1197,13 @@ function About() {
           </div>
 
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Chirag Infra+Real+Estate+ALC+Market+District+One+Sector+68+Mohali"
+            href="https://www.google.com/maps/search/?api=1&query=Castle Estates+Real+Estate+ALC+Market+District+One+Sector+68+Mohali"
             target="_blank" rel="noopener noreferrer"
-            onClick={(e) => { e.preventDefault(); window.open("https://www.google.com/maps/search/?api=1&query=Chirag Infra+Real+Estate+ALC+Market+District+One+Sector+68+Mohali", "_blank", "noopener,noreferrer"); }}
+            onClick={(e) => { e.preventDefault(); window.open("https://www.google.com/maps/search/?api=1&query=Castle Estates+Real+Estate+ALC+Market+District+One+Sector+68+Mohali", "_blank", "noopener,noreferrer"); }}
             className="gs-wrap"
-            style={{ position: "relative", display: "block", aspectRatio: "16/10", borderRadius: 8, overflow: "hidden", background: "#1F2833" }}
+            style={{ position: "relative", display: "block", aspectRatio: "16/10", borderRadius: 8, overflow: "hidden", background: "#111827" }}
           >
-            <div className="gs" style={{ position: "absolute", inset: 0, backgroundImage: "url(assets/chirag-about.jpg)", backgroundSize: "cover", backgroundPosition: "center", filter: "grayscale(0.2)" }} />
+            <div className="gs" style={{ position: "absolute", inset: 0, backgroundImage: "url(assets/castle-about.jpg)", backgroundSize: "cover", backgroundPosition: "center", filter: "grayscale(0.2)" }} />
             <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.65) 100%)" }} />
             <div style={{ position: "absolute", left: 16, right: 16, bottom: 14, color: "#FAFAFA", display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 12 }}>
               <div>
@@ -1218,7 +1218,7 @@ function About() {
         <div>
           <div className="uc" style={{ fontSize: 11, letterSpacing: "0.18em", color: "var(--mute)", marginBottom: 24 }}>◇ About Us</div>
           <p className="clash" style={{ fontSize: "clamp(24px, 3.6vw, 48px)", letterSpacing: "-0.035em", lineHeight: 1.15, margin: 0, fontWeight: 500 }}>
-            Chirag Infra is a <span className="serif-it">GMADA</span> empanelled and <span className="serif-it">RERA</span> registered firm specializing in residential, commercial and land mandates across the Mohali tri-city. Operating from ALC Market, District One in Sector 68.
+            Castle Estates is a <span className="serif-it">GMADA</span> empanelled and <span className="serif-it">RERA</span> registered firm specializing in residential, commercial and land mandates across the Mohali tri-city. Operating from ALC Market, District One in Sector 68.
           </p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 24, marginTop: 36, borderTop: "1px solid var(--line)", paddingTop: 28 }}>
             <Credit k="Practice" v="Residential · Commercial · Land" />
@@ -1258,11 +1258,11 @@ function DeskBanner() {
             <div className="desk-eyebrow">Speak to the desk</div>
             <div className="desk-row">
               <div className="desk-row-k">Direct line</div>
-              <div className="desk-row-v"><a href="tel:+919501756006">+91 95017 56006</a></div>
+              <div className="desk-row-v"><a href="tel:+919501161199">+91 95011 61199</a></div>
             </div>
             <div className="desk-row">
               <div className="desk-row-k">By message</div>
-              <div className="desk-row-v"><a href="mailto:chirag@chiraginfra.com">chirag@chiraginfra.com</a></div>
+              <div className="desk-row-v"><a href="mailto:info@castle_estates79.in">info@castle_estates79.in</a></div>
             </div>
             <div className="desk-row">
               <div className="desk-row-k">In person</div>
@@ -1283,15 +1283,15 @@ function FooterMast() {
   return (
     <footer className="foot">
       <div className="container">
-        <h2 className="foot-mast">Chirag Infra <em>Real Estate</em></h2>
+        <h2 className="foot-mast">Castle Estates <em>Real Estate</em></h2>
         <div className="foot-cols">
           <div>
             <div className="foot-h">The Desk</div>
             <ul className="foot-list">
-              <li><a href="tel:+919501756006">+91 95017 56006</a></li>
-              <li><a href="mailto:chirag@chiraginfra.com">chirag@chiraginfra.com</a></li>
+              <li><a href="tel:+919501161199">+91 95011 61199</a></li>
+              <li><a href="mailto:info@castle_estates79.in">info@castle_estates79.in</a></li>
               <li><span>ALC Market, District One</span></li>
-              <li><span>Near Petrol Pump, Sector 79, Mohali 140308</span></li>
+              <li><span>Sector 79, Sahibzada Ajit Singh Nagar, Punjab 140308</span></li>
             </ul>
           </div>
           <div>
@@ -1320,15 +1320,15 @@ function FooterMast() {
             <div className="foot-h">Elsewhere</div>
             <ul className="foot-list">
               <li><a href="https://www.instagram.com/thegreater.mohali/" target="_blank" rel="noopener noreferrer">Instagram · @thegreater.mohali</a></li>
-              <li><a href="https://www.youtube.com/@chiraginfra" target="_blank" rel="noopener noreferrer">YouTube · @chiraginfra</a></li>
-              <li><a href="https://wa.me/919501756006" target="_blank" rel="noopener noreferrer">WhatsApp · Direct line</a></li>
+              <li><a href="https://www.youtube.com/@castle_estates79" target="_blank" rel="noopener noreferrer">YouTube · @castle_estates79</a></li>
+              <li><a href="https://wa.me/919501161199" target="_blank" rel="noopener noreferrer">WhatsApp · Direct line</a></li>
             </ul>
           </div>
         </div>
         <div className="foot-bottom">
           <div className="foot-mark">
             <Crown />
-            <span>© 2026 Chirag Infra · All rights reserved</span>
+            <span>© 2026 Castle Estates · All rights reserved</span>
           </div>
           <div>PB-RERA · GMADA · JLPL Empanelled</div>
         </div>
@@ -1350,10 +1350,10 @@ function ContactBanner() {
             </h2>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 12, alignItems: "flex-end" }}>
-            <a href="tel:+919501756006" className="clash" style={{ fontSize: "clamp(22px,3.5vw,28px)", letterSpacing: "-0.02em", fontWeight: 600 }}>+91 95017 56006</a>
-            <a href="https://wa.me/919501756006" target="_blank" rel="noopener noreferrer" style={{ fontSize: 16, color: "var(--mute)" }}>WhatsApp · +91 95017 56006</a>
-            <a href="mailto:chirag@chiraginfra.com" className="uc" style={{ fontSize: 11, letterSpacing: "0.16em", marginTop: 8, borderBottom: "1px solid var(--ink)", paddingBottom: 4 }}>
-              chirag@chiraginfra.com
+            <a href="tel:+919501161199" className="clash" style={{ fontSize: "clamp(22px,3.5vw,28px)", letterSpacing: "-0.02em", fontWeight: 600 }}>+91 95011 61199</a>
+            <a href="https://wa.me/919501161199" target="_blank" rel="noopener noreferrer" style={{ fontSize: 16, color: "var(--mute)" }}>WhatsApp · +91 95011 61199</a>
+            <a href="mailto:info@castle_estates79.in" className="uc" style={{ fontSize: 11, letterSpacing: "0.16em", marginTop: 8, borderBottom: "1px solid var(--ink)", paddingBottom: 4 }}>
+              info@castle_estates79.in
             </a>
           </div>
         </div>
@@ -1371,7 +1371,7 @@ function Footer() {
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
               <Crown dark />
-              <div className="clash" style={{ color: "#FAFAFA", fontSize: 20, letterSpacing: "-0.03em" }}>Chirag Infra</div>
+              <div className="clash" style={{ color: "#FAFAFA", fontSize: 20, letterSpacing: "-0.03em" }}>Castle Estates</div>
             </div>
             <p style={{ marginTop: 20, fontSize: 14, lineHeight: 1.65, maxWidth: 300 }}>
               Property consultants & investment experts to the Mohali tri-city. GMADA/RERA accredited. ALC Market, District One, Sector 68, Mohali, Punjab 160062.
@@ -1380,15 +1380,15 @@ function Footer() {
           <FooterCol head="Navigate" links={[["Portfolio", "#portfolio"], ["Practice", "#practice"], ["Services", "#insights"], ["About", "#about"]]} />
           <FooterCol head="Practice" links={[["Residential", "#"], ["Commercial", "#"], ["Land & Plots", "#"], ["NRI Services", "#"]]} />
           <FooterCol head="Contact" links={[
-            [<span><IconPhone/> +91 95017 56006</span>, "tel:+919501756006"],
-            [<span><IconMail/> chirag@chiraginfra.com</span>, "mailto:chirag@chiraginfra.com"],
+            [<span><IconPhone/> +91 95011 61199</span>, "tel:+919501161199"],
+            [<span><IconMail/> info@castle_estates79.in</span>, "mailto:info@castle_estates79.in"],
             [<span><IconPin/> ALC Market, Sector 68, Mohali</span>, "#"],
             [<span><IconInsta/> @thegreater.mohali</span>, "https://instagram.com/thegreater.mohali"],
-            [<span><IconYouTube/> @chiraginfra</span>, "https://www.youtube.com/@chiraginfra"],
+            [<span><IconYouTube/> @castle_estates79</span>, "https://www.youtube.com/@castle_estates79"],
           ]} />
         </div>
         <div style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: 24, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
-          <div className="uc" style={{ fontSize: 10, letterSpacing: "0.18em" }}>© 2026 Chirag Infra — All rights reserved</div>
+          <div className="uc" style={{ fontSize: 10, letterSpacing: "0.18em" }}>© 2026 Castle Estates — All rights reserved</div>
           <div className="uc" style={{ fontSize: 10, letterSpacing: "0.18em" }}>PB-RERA · GMADA · JLPL Empanelled</div>
         </div>
       </div>
@@ -1448,8 +1448,8 @@ function InstagramFab() {
 /* ───────────────────── WhatsApp Float ───────────────────── */
 function WhatsAppFab() {
   const [hover, setHover] = useState(false);
-  const phone = "919501756006";
-  const text = encodeURIComponent("Hello Chirag Infra — I would like to enquire about a property listing.");
+  const phone = "919501161199";
+  const text = encodeURIComponent("Hello Castle Estates — I would like to enquire about a property listing.");
   return (
     <a
       href={`https://wa.me/${phone}?text=${text}`}
